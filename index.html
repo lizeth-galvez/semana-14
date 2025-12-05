@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lizi-Store - Tu tienda de estilo moderno y femenino</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="estilo.css"> 
+</head>
+
+<body>
+    <div class="lizi-banner">Bienvenida a Lizi-Store ✨ Tu tienda de estilo moderno y femenino</div>
+
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top" style="background-color: #ffe6fa;"> 
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#inicio">
+                <img src="imagen/logo.png" width="90px" alt="Logo Lizi-Store"> 
+                <span>Lizi-Store</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="#inicio">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#nosotros">Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#coleccion">Colección</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#galeria">Galería</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Categorías</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#coleccion">Ropa</a></li>
+                            <li><a class="dropdown-item" href="#coleccion">Accesorios</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="#coleccion">Calzado</a></li>
+                            <li><a class="dropdown-item" href="#coleccion">Ofertas</a></li>
+                            <li><a class="dropdown-item" href="#coleccion">Novedades</a></li>
+                        </ul>
+                    </li>
+                </ul>
+
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Buscar productos..." aria-label="Buscar" /> 
+                    <button class="btn btn-outline-primary" type="submit">Buscar</button> 
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section id="inicio" class="pt-3">
+            <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel" data-bs-interval="500">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="imagen/imagen2.png" class="d-block w-100 carousel-img" alt="Colección de Verano - Vestidos fluidos y colores vibrantes">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Nuestra Nueva Colección de Verano</h5>
+                            <p>Descubre la frescura y elegancia para esta temporada.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="imagen/accesorios.png" class="d-block w-100 carousel-img" alt="Accesorios brillantes - Joyería y bolsos elegantes">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Brilla con Nuestros Accesorios Exclusivos</h5>
+                            <p>El toque perfecto para cada ocasión.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="productos-destacados" class="container mt-5">
+            <h2 class="text-center mb-4" style="color:#c653ff">✨ Productos Destacados</h2>
+            <div class="row g-4">
+                <div class="col-md-3">
+                    <div class="card shadow h-100">
+                        <img src="imagen/imagen3 (2).jpg" class="card-img-top product-card-img" alt="Blusa Rosa Pastel con encaje">
+                        <div class="card-body text-center d-flex flex-column justify-content-between">
+                            <div>
+                                <h5 class="card-title">Blusa "Romantic Dream"</h5>
+                                <p class="card-text">Delicada blusa de algodón con detalles de encaje.</p>
+                                <p class="card-text fw-bold text-danger">S/29.99</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card shadow h-100">
+                        <img src="imagen/Imagen4.jpg" class="card-img-top product-card-img" alt="Pantalón Casual de tiro alto color beige">
+                        <div class="card-body text-center d-flex flex-column justify-content-between">
+                            <div>
+                                <h5 class="card-title">Pantalón "Urban Chic"</h5>
+                                <p class="card-text">Pantalón de lino casual de tiro alto y fresco.</p>
+                                <p class="card-text fw-bold text-danger">S/45.50</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card shadow h-100">
+                        <img src="imagen/Imagen5.jpg" class="card-img-top product-card-img" alt="Cartera Elegante de cuero vegano color negro">
+                        <div class="card-body text-center d-flex flex-column justify-content-between">
+                            <div>
+                                <h5 class="card-title">Bolso "Noir Elegance"</h5>
+                                <p class="card-text">Cartera de hombro de cuero vegano negro, herrajes dorados.</p>
+                                <p class="card-text fw-bold text-danger">S/68.00</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card shadow h-100">
+                        <img src="imagen/Imagen6.jpg" class="card-img-top product-card-img" alt="Zapatillas deportivas blancas con detalles pastel">
+                        <div class="card-body text-center d-flex flex-column justify-content-between">
+                            <div>
+                                <h5 class="card-title">Zapatillas "Cloud Walk"</h5>
+                                <p class="card-text">Zapatillas ultraligeras con suela de memoria y diseño moderno.</p>
+                                <p class="card-text fw-bold text-danger">S/59.99</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-5">
+                <a href="#coleccion" class="btn btn-lg btn-outline-primary">Ver toda la Colección <i class="bi bi-arrow-right"></i></a>
+            </div>
+        </section>
+
+        <hr class="my-5">
+
+        <section id="nosotros" class="container py-5">
+            <h2 class="text-center mb-5" style="color:#8a2be2">💖 Lizi Store</h2>
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <img src="imagen/nosotros.jpg" class="img-fluid rounded shadow-lg" alt="Una mujer sonriendo en un moderno showroom de ropa">
+                </div>
+                <div class="col-md-6 mt-4 mt-md-0">
+                    <h3 class="text-secondary">El Nacimiento de Lizi-Store</h3>
+                    <p class="lead">Lizi-Store nació en 2020 con la idea de 💖celebrar la feminidad moderna💖 a través de la moda.</p>
+                    <p>Cansadas de las opciones limitadas, creamos una tienda donde la calidad se une a las últimas tendencias y la comodidad es siempre una prioridad. Cada prenda es elegida pensando en la mujer que es **fuerte, elegante y siempre auténtica**.</p>
+                    <h3 class="text-secondary mt-4">Nuestros Valores</h3>
+                    <ul class="list-unstyled">
+                        <li><i class="bi bi-check-circle-fill text-success me-2"></i> ✨Calidad Premium:✨ Prendas duraderas y de excelente tacto.</li>
+                        <li><i class="bi bi-check-circle-fill text-success me-2"></i> ✨Diseño Actual:✨Siempre a la vanguardia de las tendencias europeas.</li>
+                        <li><i class="bi bi-check-circle-fill text-success me-2"></i> ✨Empoderamiento:✨ Ropa que te hace sentir segura y hermosa.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        
+        <hr class="my-5">
+
+        <section id="coleccion" class="container py-5">
+            <h2 class="text-center mb-5" style="color:#ff69b4">🛍️ Explora Toda la Colección</h2>
+            <div class="row g-4">
+                <div class="col-md-4 col-lg-3">
+                    <div class="card shadow h-100">
+                        <span class="badge bg-danger position-absolute top-0 start-0 m-2">NUEVO</span>
+                        <img src="imagen/Imagen7.jpg" class="card-img-top product-card-img" alt="Vestido floral de verano">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Vestido "Summer Breeze"</h5>
+                            <p class="card-text fw-bold text-danger">S/55.00</p>
+                        </div>
+                    </div>
+                </div>
+                 <div class="col-md-4 col-lg-3">
+                    <div class="card shadow h-100">
+                        <img src="imagen/Imagen8.jpg" class="card-img-top product-card-img" alt="Conjunto de joyería minimalista dorado">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Set Joyas "Golden Whisper"</h5>
+                            <p class="card-text fw-bold text-danger">S/38.75</p>
+                        </div>
+                    </div>
+                </div>
+                 <div class="col-md-4 col-lg-3">
+                    <div class="card shadow h-100">
+                         <span class="badge bg-success position-absolute top-0 start-0 m-2">OFERTA</span>
+                        <img src="imagen/Imagen9.jpg" class="card-img-top product-card-img" alt="Gabardina elegante color camel">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Gabardina "Autumn Grace"</h5>
+                             <p class="card-text"><del class="text-muted small">S/120.00</del> <span class="fw-bold text-danger">S/89.90</span></p>
+                        </div>
+                    </div>
+                </div>
+                 <div class="col-md-4 col-lg-3">
+                    <div class="card shadow h-100">
+                        <img src="imagen/Imagen10.jpg" class="card-img-top product-card-img" alt="Botines negros de tacón bajo">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Botín "Street Style"</h5>
+                            <p class="card-text fw-bold text-danger">S/75.00</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <hr class="my-5">
+
+        <section id="galeria" class="container py-5">
+            <h2 class="text-center mb-5" style="color:#c653ff">📸 Galería de Inspiración #LiziStore</h2>
+            <p class="text-center lead text-muted">Mira cómo nuestras clientas combinan sus prendas favoritas y descubre el lookbook de la temporada.</p>
+            
+            <div class="row g-3">
+                
+                <div class="col-lg-4 col-md-6">
+                    <img src="imagen/imagen11.jpg" class="img-fluid w-100 rounded shadow-sm hover-grow" alt="Lookbook modelo en vestido de verano">
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <img src="imagen/combinacion.jpg" class="img-fluid w-100 rounded shadow-sm hover-grow" alt="Combinación de accesorios">
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <img src="imagen/ropa.png" class="img-fluid w-100 rounded shadow-sm hover-grow" alt="Foto de clienta con jeans y blusa">
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <img src="imagen/oficina.jpg" class="img-fluid w-100 rounded shadow-sm hover-grow" alt="Outfit casual de oficina">
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <img src="imagen/zaybo.png" class="img-fluid w-100 rounded shadow-sm hover-grow" alt="Primer plano de zapatillas y bolso">
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <img src="imagen/urbano.jpg" class="img-fluid w-100 rounded shadow-sm hover-grow" alt="Clienta posando en un paisaje urbano">
+                </div>
+            </div>
+        </section>
+
+        <hr class="my-5">
+
+        <section id="contacto" class="container py-5">
+            <h2 class="text-center mb-5" style="color:#ff69b4">📞 ¿Tienes Alguna Pregunta? Contáctanos</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <h4 class="mb-3 text-secondary">Envíanos un Mensaje</h4>
+                    <form>
+                        <div class="mb-3"><input type="text" class="form-control" placeholder="Nombre completo" required></div>
+                        <div class="mb-3"><input type="email" class="form-control" placeholder="Correo electrónico" required></div>
+                        <div class="mb-3"><input type="text" class="form-control" placeholder="Asunto del mensaje"></div>
+                        <div class="mb-3"><textarea class="form-control" rows="4" placeholder="Tu mensaje..." required></textarea></div>
+                        <button type="submit" class="btn btn-primary w-100">Enviar Mensaje</button>
+                    </form>
+                </div>
+                <div class="col-md-6 mt-5 mt-md-0">
+                    <h4 class="mb-3 text-secondary">Información de Contacto</h4>
+                    <ul class="list-unstyled contact-info">
+                        <li><i class="bi bi-geo-alt-fill me-2"></i> **Dirección:** Jr.Miraflores 123, Distrito Ate, Lima.</li>
+                        <li><i class="bi bi-envelope-fill me-2"></i> **Soporte al Cliente:** soporte@lizi-store.com</li>
+                        <li><i class="bi bi-telephone-fill me-2"></i> **Teléfono:** 951553869</li>
+                        <li><i class="bi bi-clock-fill me-2"></i> **Horario de Atención:** Lun - Vie, 9:00 AM - 8:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <footer class="mt-5 py-4 text-center">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5 class="footer-heading">Lizi-Store</h5>
+                    <p>Moda moderna, femenina y accesible.</p>
+                </div>
+                <div class="col-md-4">
+                    <h5 class="footer-heading">Síguenos</h5>
+                     <div class="social-icons">
+                        <a href="#" class="mx-2"><i class="bi bi-facebook fs-4"></i></a>
+                        <a href="#" class="mx-2"><i class="bi bi-instagram fs-4"></i></a>
+                        <a href="#" class="mx-2"><i class="bi bi-twitter fs-4"></i></a>
+                    </div>
+                </div>
+            </div>
+            <p class="mt-4 mb-0 small border-top pt-3">© 2025 Lizi-Store · Diseñado con 💖 estilo moderno y femenino</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>

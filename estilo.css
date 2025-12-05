@@ -1,0 +1,166 @@
+body {
+    font-family: 'Arial', sans-serif;
+    color: #333;
+}
+
+/* Colores de Marca */
+:root {
+    --primary-pink: #ff69b4; /* Rosa Fuerte */
+    --secondary-purple: #8a2be2; /* Púrpura */
+    --light-pink: #ffe6fa; /* Fondo NavBar */
+    --banner-pink: #ffccf0; /* Fondo Banner */
+}
+
+/* Banner Superior */
+.lizi-banner {
+    background-color: var(--banner-pink);
+    color: var(--secondary-purple);
+    text-align: center;
+    padding: 15px 0;
+    font-size: 1.2em;
+    font-weight: bold;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Navbar */
+.navbar {
+    z-index: 1020; /* Para que el sticky-top esté sobre el resto del contenido */
+    box-shadow: 0 1px 5px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand span {
+    font-weight: bold;
+    color: var(--secondary-purple);
+    margin-left: 5px;
+}
+
+.nav-link {
+    color: var(--primary-pink) !important; 
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    transition: color 0.3s;
+}
+
+.nav-link:hover {
+    color: var(--secondary-purple) !important;
+}
+
+.nav-link.active {
+    color: var(--secondary-purple) !important; 
+    border-bottom: 2px solid var(--secondary-purple);
+}
+
+/* Botones de búsqueda */
+.btn-outline-primary {
+    color: var(--secondary-purple);
+    border-color: var(--secondary-purple);
+}
+.btn-outline-primary:hover {
+    background-color: var(--secondary-purple);
+    color: white;
+}
+
+/* Carrusel */
+.carousel-img {
+    height: 60vh; /* 60% de la altura de la ventana */
+    object-fit: cover;
+}
+
+.carousel-caption {
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 15px;
+    border-radius: 8px;
+    bottom: 20%;
+}
+
+/* Tarjetas de Producto */
+.card {
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.product-card-img {
+    height: 280px; 
+    object-fit: cover; 
+}
+
+.card-title {
+    color: var(--secondary-purple);
+    font-weight: bold;
+}
+
+/* Botones de Acción */
+.btn-primary {
+    background-color: var(--primary-pink); 
+    border-color: var(--primary-pink);
+}
+.btn-primary:hover {
+    background-color: #e04a9b;
+    border-color: #e04a9b;
+}
+
+.btn-outline-info {
+    color: var(--primary-pink);
+    border-color: var(--primary-pink);
+}
+
+.btn-outline-info:hover {
+    background-color: var(--primary-pink);
+    color: white;
+}
+
+/* Galería (Efecto Hover) */
+.hover-grow {
+    transition: transform 0.3s ease;
+}
+.hover-grow:hover {
+    transform: scale(1.03);
+}
+
+/* Contacto */
+.contact-info li {
+    padding: 5px 0;
+}
+.contact-info i {
+    color: var(--primary-pink);
+}
+
+/* Footer */
+footer {
+    background-color: var(--banner-pink); 
+    color: var(--secondary-purple);
+    font-size: 0.9em;
+    box-shadow: 0 -2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.footer-heading {
+    color: var(--primary-pink);
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.footer-link {
+    color: var(--secondary-purple);
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-link:hover {
+    color: var(--primary-pink);
+}
+
+.social-icons a {
+    color: var(--secondary-purple) !important; 
+    transition: color 0.3s;
+}
+
+.social-icons a:hover {
+    color: var(--primary-pink) !important;
+}
